@@ -15,30 +15,35 @@
         // Physical QWERTY positions; comma/dot are now TAB/ESC.
         combo_bt1 { // L+M
             timeout-ms = <32>;
+            require-prior-idle-ms = <100>;
             key-positions = <18 27>;
             layers = <BASE>;
             bindings = <&bt BT_SEL 0>;
         };
         combo_bt2 { // L+comma
             timeout-ms = <32>;
+            require-prior-idle-ms = <100>;
             key-positions = <18 28>;
             layers = <BASE>;
             bindings = <&bt BT_SEL 1>;
         };
         combo_bt3 { // L+dot
             timeout-ms = <32>;
+            require-prior-idle-ms = <100>;
             key-positions = <18 29>;
             layers = <BASE>;
             bindings = <&bt BT_SEL 2>;
         };
         combo_bt4 { // L+H
             timeout-ms = <32>;
+            require-prior-idle-ms = <100>;
             key-positions = <18 16>;
             layers = <BASE>;
             bindings = <&bt BT_SEL 3>;
         };
         combo_bt5 { // L+K
             timeout-ms = <32>;
+            require-prior-idle-ms = <100>;
             key-positions = <18 17>;
             layers = <BASE>;
             bindings = <&bt BT_SEL 4>;
